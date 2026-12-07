@@ -27,7 +27,7 @@ Each stream ranks what it finds by relevance to my research in three rings: inne
 ![How the Research Radar runs, from the weekly streams to the researcher](images/radar-flow.svg)
 
 - The three streams run as separate scheduled tasks on different weekdays, so my own computer does not need to be on.
-- A large language model judges the relevance of what is found and writes short summaries. For the policy stream, a fixed search runs first and the model only assesses the candidates it returns. This keeps the use of the model limited and the search reproducible.
+- A large language model (Claude, by Anthropic) judges the relevance of what is found and writes short summaries. For the policy stream, a fixed search runs first and the model only assesses the candidates it returns. This keeps the use of the model limited and the search reproducible.
 - Papers already in my reference library are recognised and left out.
 - All findings are kept in a cumulative archive. From it, the vault derives statistics and recurring themes across the three streams over time, such as which keywords come up more often.
 - Nothing enters my research automatically. Every Monday I spend half an hour on the weekly overview, with a longer review on the first Monday of each month. I decide which items become literature, observations or candidate documents for the policy corpus.

@@ -4,9 +4,9 @@
 
 The Research Radar is a weekly scan of new science, policy and public debate on circular area development. I built it to keep up with a fast-moving field without spending hours a week searching by hand. It is part of my PhD research at the Faculty of Architecture and the Built Environment, TU Delft.
 
-![An animated illustration of the Research Radar page: a sweep passes over items by sub-question and each sends out a ring, the item card changes with each turn, and the top items of the week are listed per stream](images/radar-demo.svg)
+[![An animated illustration of the Research Radar page: a sweep passes over items by sub-question and each sends out a ring, the item card changes with each turn, and the top items of the week are listed per stream](images/radar-demo.svg)](images/radar-demo.svg)
 
-*Illustration of the Research Radar page, drawn with example data.*
+*Illustration of the Research Radar page, drawn with example data.* Click the image to see it at full size.
 
 This repository only describes how the radar works and how it is set up. It does not contain code, prompts, configuration, credentials or collected data.
 
@@ -34,9 +34,9 @@ Each stream ranks what it finds by relevance to my research in three rings: inne
 
 ## What it looks like
 
-![The trends view, with rising and fading phrases across the three streams and a comparison of terms over time](images/trends.svg)
+[![The trends view, with rising and fading phrases across the three streams and a comparison of terms over time](images/trends.svg)](images/trends.svg)
 
-The trends view, drawn with example data. Phrases from the titles of all reported items are counted per week, so rising and fading themes become visible, and terms can be compared over time.
+The trends view, drawn with example data. Click the image to see it at full size. Phrases from the titles of all reported items are counted per week, so rising and fading themes become visible, and terms can be compared over time.
 
 ## From radar to research
 
@@ -46,13 +46,13 @@ From each item in the weekly overview I can take one of three routes, each with 
 - Items from the policy and society streams can be saved as observation notes. Together with my notes from meetings and field visits, they build an observation database on an observation dashboard that I can analyse later.
 - Until the policy corpus of my PhD closes on 31 December 2026, policy documents can be flagged as candidates for it. They are then screened and added by hand.
 
-![The reading board, with papers by sub-question in to read, reading and read](images/reading-board.svg)
+[![The reading board, with papers by sub-question in to read, reading and read](images/reading-board.svg)](images/reading-board.svg)
 
-The reading board, drawn with example data. Papers from Zotero are sorted by reading status, with the three picks for this week marked.
+The reading board, drawn with example data. Click the image to see it at full size. Papers from Zotero are sorted by reading status, with the three picks for this week marked.
 
-![The observation dashboard, with key figures, gap ratings and the table of observations](images/observations.svg)
+[![The observation dashboard, with key figures, gap ratings and the table of observations](images/observations.svg)](images/observations.svg)
 
-The observation dashboard, drawn with example data. Radar items sit next to my own field notes and coded statements.
+The observation dashboard, drawn with example data. Click the image to see it at full size. Radar items sit next to my own field notes and coded statements.
 
 ## Scope
 
